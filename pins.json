@@ -230,9 +230,9 @@
     },
     {
       "action": "aws-actions/configure-aws-credentials",
-      "tag": "v6.3.1",
-      "sha": "45666896f5d8e0f10ae255413f3a4cdd03bdc8f5",
-      "published_at": "2026-11-25T18:22:20Z"
+      "tag": "v6.3.2",
+      "sha": "dc15517bef6b1d2dbba9c6871a971c61ecfbc08e",
+      "published_at": "2026-11-30T22:34:52Z"
     },
     {
       "action": "cli/gh-extension-precompile",
