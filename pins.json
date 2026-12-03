@@ -15,8 +15,8 @@
     {
       "action": "Homebrew/actions/cache-homebrew-prefix",
       "tag": "main",
-      "sha": "b4c226ae32acab42c7c2c0745ad224a1e9958022",
-      "published_at": "2026-11-27T16:03:22Z"
+      "sha": "10669e71e42bc61dc512fc78f7e9ef0b089d5e09",
+      "published_at": "2026-12-02T10:50:50Z"
     },
     {
       "action": "Homebrew/actions/create-or-update-issue",
@@ -39,8 +39,8 @@
     {
       "action": "Homebrew/actions/setup-commit-signing",
       "tag": "main",
-      "sha": "b4c226ae32acab42c7c2c0745ad224a1e9958022",
-      "published_at": "2026-11-27T16:03:22Z"
+      "sha": "10669e71e42bc61dc512fc78f7e9ef0b089d5e09",
+      "published_at": "2026-12-02T10:50:50Z"
     },
     {
       "action": "Homebrew/actions/setup-homebrew",
