@@ -27,8 +27,8 @@
     {
       "action": "Homebrew/actions/git-try-push",
       "tag": "main",
-      "sha": "10669e71e42bc61dc512fc78f7e9ef0b089d5e09",
-      "published_at": "2026-12-02T10:50:50Z"
+      "sha": "b5774e604ae5b43db5b6eb59a831cb604f1ce660",
+      "published_at": "2026-12-04T08:18:22Z"
     },
     {
       "action": "Homebrew/actions/git-user-config",
