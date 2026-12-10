@@ -290,9 +290,9 @@
     },
     {
       "action": "googleapis/release-please-action",
-      "tag": "v5.0.1",
-      "sha": "21a2b05a5faf3c5fea4996318c611f7d506ce848",
-      "published_at": "2026-12-08T17:51:40Z"
+      "tag": "v5.0.2",
+      "sha": "668c1de704f17c706ec89857d41bc761a4835d9a",
+      "published_at": "2026-12-09T23:27:26Z"
     },
     {
       "action": "goreleaser/goreleaser-action",
