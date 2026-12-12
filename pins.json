@@ -45,8 +45,8 @@
     {
       "action": "Homebrew/actions/setup-homebrew",
       "tag": "main",
-      "sha": "8f7ee6bcc045d8ec1a9177445a0ace186f166508",
-      "published_at": "2026-12-09T09:34:03Z"
+      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
+      "published_at": "2026-12-11T08:25:06Z"
     },
     {
       "action": "Homebrew/actions/setup-ruby",
@@ -224,9 +224,9 @@
     },
     {
       "action": "aws-actions/amazon-ecr-login",
-      "tag": "v2.2.0",
-      "sha": "7290e214a610b32bc0eef81748948b6d466a8783",
-      "published_at": "2026-11-17T19:21:36Z"
+      "tag": "v2.2.1",
+      "sha": "4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47",
+      "published_at": "2026-12-11T20:01:34Z"
     },
     {
       "action": "aws-actions/configure-aws-credentials",
