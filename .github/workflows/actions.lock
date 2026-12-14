@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'aws-actions/configure-aws-credentials@v6.3.0'
+        - 'aws-actions/configure-aws-credentials@v6.3.2'
     '.github/workflows/cron_hourly_refresh_pins.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.3.0'
@@ -28,8 +28,8 @@ dependencies:
         commit: 'sha1-64ab729a6294000f5aa4a4bc0b73d1f32bc45510'
         owner_id: 44036562
         repo_id: 642580244
-    'aws-actions/configure-aws-credentials@v6.3.0':
-        ref: 'v6.3.0'
-        commit: 'sha1-e1253824e5c10ff9df46874f81ed3ec929e19cfd'
+    'aws-actions/configure-aws-credentials@v6.3.2':
+        ref: 'v6.3.2'
+        commit: 'sha1-dc15517bef6b1d2dbba9c6871a971c61ecfbc08e'
         owner_id: 57468012
         repo_id: 220391287
