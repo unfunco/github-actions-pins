@@ -272,9 +272,9 @@
     },
     {
       "action": "github/codeql-action/analyze",
-      "tag": "codeql-bundle-v2.27.6",
-      "sha": "38112626f97ac1fd7acf3df7ebca51f4677c1b38",
-      "published_at": "2026-11-24T09:57:45Z"
+      "tag": "codeql-bundle-v2.27.7",
+      "sha": "85fbd84f16fa50e45d9220231f4d97196476e3bf",
+      "published_at": "2026-12-14T17:56:13Z"
     },
     {
       "action": "github/codeql-action/init",
