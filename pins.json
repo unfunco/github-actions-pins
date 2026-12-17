@@ -15,44 +15,44 @@
     {
       "action": "Homebrew/actions/cache-homebrew-prefix",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "Homebrew/actions/create-or-update-issue",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "Homebrew/actions/git-try-push",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "Homebrew/actions/git-user-config",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "Homebrew/actions/setup-commit-signing",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "Homebrew/actions/setup-homebrew",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "Homebrew/actions/setup-ruby",
       "tag": "main",
-      "sha": "9938643fc0d849caeb9950072e7d54294e160eb2",
-      "published_at": "2026-12-11T08:25:06Z"
+      "sha": "0b16b605ebbe8881267b416ec353d8c56db035f2",
+      "published_at": "2026-12-16T11:25:08Z"
     },
     {
       "action": "JasonEtco/create-an-issue",
@@ -206,9 +206,9 @@
     },
     {
       "action": "actions/upload-pages-artifact",
-      "tag": "v5.0.0",
-      "sha": "fc324d3547104276b827a68afc52ff2a11cc49c9",
-      "published_at": "2026-04-10T18:22:59Z"
+      "tag": "v5.0.1",
+      "sha": "184611a949513b20f61dfa428290541c8711cfdf",
+      "published_at": "2026-12-17T06:33:19Z"
     },
     {
       "action": "actions/upload-release-asset",
@@ -230,9 +230,9 @@
     },
     {
       "action": "aws-actions/configure-aws-credentials",
-      "tag": "v6.3.2",
-      "sha": "dc15517bef6b1d2dbba9c6871a971c61ecfbc08e",
-      "published_at": "2026-11-30T22:34:52Z"
+      "tag": "v6.3.3",
+      "sha": "789683517d297d8e6dae7a179e3ab5483a61a739",
+      "published_at": "2026-12-15T18:15:51Z"
     },
     {
       "action": "cli/gh-extension-precompile",
@@ -272,27 +272,27 @@
     },
     {
       "action": "github/codeql-action/analyze",
-      "tag": "codeql-bundle-v2.27.6",
-      "sha": "38112626f97ac1fd7acf3df7ebca51f4677c1b38",
-      "published_at": "2026-11-24T09:57:45Z"
+      "tag": "codeql-bundle-v2.27.7",
+      "sha": "85fbd84f16fa50e45d9220231f4d97196476e3bf",
+      "published_at": "2026-12-14T17:56:13Z"
     },
     {
       "action": "github/codeql-action/init",
-      "tag": "codeql-bundle-v2.27.6",
-      "sha": "38112626f97ac1fd7acf3df7ebca51f4677c1b38",
-      "published_at": "2026-11-24T09:57:45Z"
+      "tag": "codeql-bundle-v2.27.7",
+      "sha": "85fbd84f16fa50e45d9220231f4d97196476e3bf",
+      "published_at": "2026-12-14T17:56:13Z"
     },
     {
       "action": "github/codeql-action/upload-sarif",
-      "tag": "codeql-bundle-v2.27.6",
-      "sha": "38112626f97ac1fd7acf3df7ebca51f4677c1b38",
-      "published_at": "2026-11-24T09:57:45Z"
+      "tag": "codeql-bundle-v2.27.7",
+      "sha": "85fbd84f16fa50e45d9220231f4d97196476e3bf",
+      "published_at": "2026-12-14T17:56:13Z"
     },
     {
       "action": "googleapis/release-please-action",
-      "tag": "v5.0.2",
-      "sha": "668c1de704f17c706ec89857d41bc761a4835d9a",
-      "published_at": "2026-12-09T23:27:26Z"
+      "tag": "v5.0.3",
+      "sha": "551209b7dd10cb61b2fbcdce28aa097d1e689759",
+      "published_at": "2026-12-14T17:40:48Z"
     },
     {
       "action": "goreleaser/goreleaser-action",
@@ -308,9 +308,9 @@
     },
     {
       "action": "peter-evans/create-pull-request",
-      "tag": "v8.1.3",
-      "sha": "3ffccacd46053766916f087ce41d627c0b8cf2d1",
-      "published_at": "2026-11-10T13:06:27Z"
+      "tag": "v8.1.4",
+      "sha": "197560e40247a4a511e4a792e6dbcfbcabd37b03",
+      "published_at": "2026-12-14T15:59:31Z"
     },
     {
       "action": "terraform-docs/gh-actions",
