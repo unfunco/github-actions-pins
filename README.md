@@ -1,14 +1,15 @@
 # GitHub Actions Pins
 
+> [!NOTE]
+> This repository is no longer maintained. The published pins are no longer updated,
+> and requests for new pins are no longer processed.
+> Use [**`gh actions-lock`**](https://github.com/github/gh-actions-lock) to generate and verify a lockfile for the GitHub Actions your workflows use.
+
 A repository for tracking pinned GitHub Actions metadata.
 
 The source list lives in `actions.csv`. Each row contains two columns:
 `action,ref_override`, leaving `ref_override` empty when no override is needed.
 
-`gh pin` can open an issue titled `Add actions to pin list` with the `pins`
-label. Applying that label approves the request; the issue workflow validates
-its `owner/action@ref` entries and opens an auto-merge pull request that updates
-both `actions.csv` and `pins.json`.
 Action subpaths remain part of the pin key, while metadata resolves against the
 root `owner/repo`. Full commit SHA references do not need pin-list entries.
 
